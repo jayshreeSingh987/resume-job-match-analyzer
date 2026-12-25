@@ -1,0 +1,24 @@
+Jayshree Singh
+Mumbai, India
+
+SUMMARY
+MCA student at D.Y. Patil University with a BCA background, skilled in Python, SQL,
+data analytics and machine learning. Immediate joiner looking for data / ML intern roles
+in Mumbai, Navi Mumbai and Thane.
+
+SKILLS
+Python, Java, SQL, MySQL, Pandas, NumPy, scikit-learn, Excel, Power BI, Flask,
+HTML, CSS, Git, data visualization, statistics, software testing, manual testing.
+
+PROJECTS
+Employee Attrition Prediction - Built a machine learning classification model with
+Python, Pandas and scikit-learn to predict which employees are likely to leave.
+Cleaned and explored the dataset, engineered features and compared models.
+
+Email Spam Detection - Built an NLP text classification project using TF-IDF and
+scikit-learn to classify emails as spam or not spam, with data cleaning and
+evaluation using accuracy and a confusion matrix.
+
+EDUCATION
+MCA, D.Y. Patil University (2025 - present)
+BCA (2022 - 2025)

@@ -1,0 +1,11 @@
+Data Analyst Intern - Mumbai
+
+We are looking for a Data Analyst Intern to join our team in Mumbai.
+The candidate should have strong SQL and MySQL skills, advanced Excel,
+and Python with Pandas and NumPy for data analysis and data cleaning.
+Experience with Power BI or Tableau dashboards and data visualization is required.
+Knowledge of statistics, machine learning basics and scikit-learn is a plus.
+You will build dashboards, prepare MIS reports, analyse business data and
+present insights to stakeholders. Good communication skills and problem
+solving are important. Familiarity with Git and REST APIs is preferred.
+Qualification: BCA, MCA, B.Sc. or a related degree. Freshers may apply.

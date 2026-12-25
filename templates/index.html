@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume–Job Match Analyzer</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <p class="eyebrow">Python · Flask · scikit-learn · NLP</p>
+      <h1>Resume–Job Match Analyzer</h1>
+      <p class="sub">Paste your resume and a job description. The app compares skills and
+      TF-IDF text similarity, then shows what matches, what is missing, and how to tailor your resume.</p>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <label for="resume">Your resume</label>
+        <textarea id="resume" rows="14" placeholder="Paste your resume text here…"></textarea>
+        <label class="upload">…or upload resume (.txt / .pdf / .docx)
+          <input type="file" id="resumeFile" accept=".txt,.pdf,.docx">
+        </label>
+      </div>
+      <div class="card">
+        <label for="job">Job description</label>
+        <textarea id="job" rows="14" placeholder="Paste the full job description here…"></textarea>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button id="analyzeBtn" class="primary">Analyze match</button>
+      <button id="sampleBtn" class="ghost">Load sample</button>
+      <span id="status" role="status"></span>
+    </div>
+
+    <section id="result" class="result hidden" aria-live="polite">
+      <div class="score-card card">
+        <div id="ring" class="ring"><span id="score">–</span></div>
+        <div>
+          <h2 id="verdict"></h2>
+          <p id="breakdown"></p>
+          <p id="note" class="muted"></p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Matched skills</h3>
+          <div id="matched" class="chips"></div>
+          <h3>Missing skills</h3>
+          <div id="missing" class="chips"></div>
+        </div>
+        <div class="card">
+          <h3>How to improve this application</h3>
+          <ul id="recommendations"></ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Top job-description keywords</h3>
+        <div id="keywords" class="chips"></div>
+      </div>
+    </section>
+
+    <footer class="muted">Built with Python, Flask, Pandas-style text processing and scikit-learn TF-IDF.
+    Your text is analysed on this server only and is not stored.</footer>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
